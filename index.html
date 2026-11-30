@@ -575,31 +575,9 @@
           <div class="adm-icon green" style="overflow:hidden; padding:0;">
             <img loading="lazy" src="images/assets/apply.webp" alt="Apply Online" style="width:100%; height:100%; object-fit:cover; display:block;" onerror="this.style.display='none'">
           </div>
-          <div><h3>Apply Online</h3><span class="adm-sub">Quick enquiry we'll contact you</span></div>
+          <div><h3>Apply Online</h3><span class="adm-sub">Complete our online application</span></div>
         </div>
-        <form class="apply-form" onsubmit="submitForm(event)">
-          <div class="form-row">
-            <div class="form-group"><label>Parent / Guardian Name *</label><input type="text" id="parentName" placeholder="Full name" required></div>
-            <div class="form-group"><label>Phone Number *</label><input type="tel" id="phone" placeholder="+256 700 000 000" required></div>
-          </div>
-          <div class="form-row">
-            <div class="form-group"><label>Child's Full Name *</label><input type="text" id="childName" placeholder="Full name" required></div>
-            <div class="form-group"><label>Applying for Class *</label>
-              <select id="classLevel" required>
-                <option value="">Select level</option>
-                <option>Baby Class</option><option>Middle Class</option><option>Top Class</option>
-                <option>Primary 1</option><option>Primary 2</option><option>Primary 3</option>
-                <option>Primary 4</option><option>Primary 5</option><option>Primary 6</option><option>Primary 7</option>
-              </select>
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="form-group"><label>Section</label><select id="section"><option>Day</option><option>Boarding</option></select></div>
-            <div class="form-group"><label>Email Address</label><input type="email" id="email" placeholder="email@example.com"></div>
-          </div>
-          <div class="form-group"><label>Message / Questions</label><textarea id="message" rows="3" placeholder="Any additional information..."></textarea></div>
-          <button type="submit" class="btn-submit">Submit Application Enquiry</button>
-        </form>
+        <a href="https://app.brightsparksjunior.ac.ug/apply/bright-sparks-junior-school" class="btn-primary" style="display:block; text-align:center;">Apply now</a>
         <p style="font-size:0.74rem; color:var(--text-muted); margin-top:10px; text-align:center;">Or email: <a href="mailto:brightsparksjuniorsch@gmail.com" style="color:var(--navy); font-weight:600;">brightsparksjuniorsch@gmail.com</a></p>
       </div>
 
@@ -801,30 +779,6 @@
     t.textContent = msg;
     t.classList.add('show');
     setTimeout(() => t.classList.remove('show'), duration);
-  }
-
-  function submitForm(e) {
-    e.preventDefault();
-    const parentName = document.getElementById('parentName').value;
-    const phone = document.getElementById('phone').value;
-    const childName = document.getElementById('childName').value;
-    const classLevel = document.getElementById('classLevel').value;
-    const section = document.getElementById('section').value;
-    const email = document.getElementById('email').value;
-    const message = document.getElementById('message').value;
-    const subject = encodeURIComponent('Admission Enquiry: ' + childName + ' — ' + classLevel);
-    const body = encodeURIComponent(
-      'Dear Bright Sparks Junior School Team,\n\n' +
-      'I am writing to enquire about admission for my child.\n\n' +
-      'Parent / Guardian: ' + parentName + '\n' +
-      'Phone: ' + phone + '\n' +
-      'Email: ' + (email || 'Not provided') + '\n' +
-      'Child Name: ' + childName + '\n' +
-      'Applying for: ' + classLevel + ' (' + section + ')\n\n' +
-      'Additional Info:\n' + (message || 'None') + '\n\nThank you.'
-    );
-    window.location.href = 'mailto:brightsparksjuniorsch@gmail.com?subject=' + subject + '&body=' + body;
-    showToast('Opening your email app to submit the application!');
   }
 
   // School Calendar

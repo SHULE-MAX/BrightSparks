@@ -3,14 +3,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://brightsparksjunior.ac.ug/news/we-celebrated-your-journey-listened-to-your-stories-and-relived-the-music-just-hours-ago-today-we-struggle-to-comprehend-that-youre-gone-rest-easy-legend/</loc>
+    <loc>https://brightsparksjunior.ac.ug/news/breaking-news/</loc>
     <news:news>
       <news:publication>
         <news:name>Bright Sparks Junior School</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-02T09:00:00+03:00</news:publication_date>
-      <news:title>We celebrated your journey, listened to your stories and relived the music just hours ago.              Today, we struggle to comprehend that you&#39;re gone!  Rest Easy Legend.</news:title>
+      <news:publication_date>2026-12-03T09:00:00+03:00</news:publication_date>
+      <news:title>BREAKING NEWS</news:title>
     </news:news>
   </url>
   <url>
@@ -25,25 +25,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://brightsparksjunior.ac.ug/news/world-aids-day/</loc>
+    <loc>https://brightsparksjunior.ac.ug/news/we-celebrated-your-journey-listened-to-your-stories-and-relived-the-music-just-hours-ago-today-we-struggle-to-comprehend-that-youre-gone-rest-easy-legend/</loc>
     <news:news>
       <news:publication>
         <news:name>Bright Sparks Junior School</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-01T09:00:00+03:00</news:publication_date>
-      <news:title>World AIDS Day</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightsparksjunior.ac.ug/news/new-and-last-month2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Bright Sparks Junior School</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T09:00:00+03:00</news:publication_date>
-      <news:title>New and last month,2026</news:title>
+      <news:publication_date>2026-12-02T09:00:00+03:00</news:publication_date>
+      <news:title>We celebrated your journey, listened to your stories and relived the music just hours ago.              Today, we struggle to comprehend that you&#39;re gone!  Rest Easy Legend.</news:title>
     </news:news>
   </url>
 </urlset>

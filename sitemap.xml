@@ -3,7 +3,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://brightsparksjunior.ac.ug/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -15,7 +15,7 @@
   </url>
   <url>
     <loc>https://brightsparksjunior.ac.ug/news.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -68,13 +68,19 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://brightsparksjunior.ac.ug/news/we-celebrated-your-journey-listened-to-your-stories-and-relived-the-music-just-hours-ago-today-we-struggle-to-comprehend-that-youre-gone-rest-easy-legend/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://brightsparksjunior.ac.ug/news/breaking-news/</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://brightsparksjunior.ac.ug/news/prossy-mayanja-mother-of-jose-chameleon-arrives-at-the-singers-home-seguku-where-the-family-and-mourners-have-gathered/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://brightsparksjunior.ac.ug/news/we-celebrated-your-journey-listened-to-your-stories-and-relived-the-music-just-hours-ago-today-we-struggle-to-comprehend-that-youre-gone-rest-easy-legend/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -116,13 +122,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://brightsparksjunior.ac.ug/news/our-own-seating-centre-bright-sparks-junior-school/</loc>
+    <loc>https://brightsparksjunior.ac.ug/news/mathematics-and-social-studies/</loc>
     <lastmod>2026-11-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://brightsparksjunior.ac.ug/news/mathematics-and-social-studies/</loc>
+    <loc>https://brightsparksjunior.ac.ug/news/our-own-seating-centre-bright-sparks-junior-school/</loc>
     <lastmod>2026-11-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -134,13 +140,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://brightsparksjunior.ac.ug/news/bright-sparks-junior-school-wishes-success-to-our-p7-candidates-2026/</loc>
+    <loc>https://brightsparksjunior.ac.ug/news/dua-dedication-prayers-and-academic-day/</loc>
     <lastmod>2026-10-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://brightsparksjunior.ac.ug/news/dua-dedication-prayers-and-academic-day/</loc>
+    <loc>https://brightsparksjunior.ac.ug/news/bright-sparks-junior-school-wishes-success-to-our-p7-candidates-2026/</loc>
     <lastmod>2026-10-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

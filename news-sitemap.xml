@@ -13,26 +13,4 @@
       <news:title>BREAKING NEWS</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://brightsparksjunior.ac.ug/news/prossy-mayanja-mother-of-jose-chameleon-arrives-at-the-singers-home-seguku-where-the-family-and-mourners-have-gathered/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Bright Sparks Junior School</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T09:00:00+03:00</news:publication_date>
-      <news:title>PROSSY MAYANJA, mother of Jose Chameleon arrives at the singer&#39;s home Seguku, where the family and mourners have gathered.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://brightsparksjunior.ac.ug/news/we-celebrated-your-journey-listened-to-your-stories-and-relived-the-music-just-hours-ago-today-we-struggle-to-comprehend-that-youre-gone-rest-easy-legend/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Bright Sparks Junior School</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T09:00:00+03:00</news:publication_date>
-      <news:title>We celebrated your journey, listened to your stories and relived the music just hours ago.              Today, we struggle to comprehend that you&#39;re gone!  Rest Easy Legend.</news:title>
-    </news:news>
-  </url>
 </urlset>
